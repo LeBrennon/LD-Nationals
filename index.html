@@ -1,0 +1,333 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Dribblers Nationals</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22%23EF6C1A%22/%3E%0A%3Cg%20stroke%3D%22%231A1407%22%20stroke-width%3D%223.6%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%0A%3Cline%20x1%3D%2232%22%20y1%3D%223%22%20x2%3D%2232%22%20y2%3D%2261%22/%3E%0A%3Cline%20x1%3D%223%22%20y1%3D%2232%22%20x2%3D%2261%22%20y2%3D%2232%22/%3E%0A%3Cpath%20d%3D%22M10%2012C23%2021%2025%2043%2017%2054%22/%3E%0A%3Cpath%20d%3D%22M54%2012C41%2021%2039%2043%2047%2054%22/%3E%0A%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAABmJLR0QA/wD/AP+gvaeTAAAeRElEQVR4nO2deZwU5ZnHf0919TF3z8lMzwAzyKXgsQEV8YhoMB4b3SCi7nquERFmxETjZ90km8kaNR7ZSGYgEV2PaIyIxOga0XhGDFEUEYRwyiDDNMzZc/dVXe/+AaPD0Mdb3VVdVT31/W+m3qp+qurXbz/v8z7v8wIWFhYWFhYWFppDehuQyXg8yKag6woGNgMACLSROQOrvV4M6m1bpmIJWiM8ZVmzIcsvAKgccagFgrDA2+Zfr4ddmY4laJVouqHaleeSigVC8Zr9/pPu+bj/UUlGdrS2ooDBn5yae8vl47K2yAydfQGxs+apfYF025yJiHobYCa6lnrGQaYTBcaOZ4RqMFQDqAEwHgjlDLXbcCgMSY59HUlG9oZD4Wfm1zhhA+DODcFX6+kHsB9AEwj7AGpiMm1nTP68eIW3WdMbyyCsHjoGbYtLy+0kngEBZ4HRTAAnAijkOfe0NV0YCLO4bXLshA2XF/Ga4wNoC0jeCEbr7Dbp77nL2lp5Tx5NWII+QtfCCQWCw/8tRnQhGM4FMDGZ6/SHGU5f08XV9qPLi5BrT/oV7GbAe0TsdRnBt4obunqTvVAmMaoF3bXUM45kugIM3wHYmVDBBesLyZj1Rx9X2w/nFSLPIaT6kQAQBtjfAOEVWWYvjmYXZdQJun9p2ZhwxHYVga5kwCyo/Ax0EvRwGID1ILwghiPP5/22tU3tDzAyo0LQrB5CT6fnPMawEMC/ALBr9VkGEPRwIgDeJdDKgpKWl6gekpYfZgQyWtBdCycUCM7AQsawBMD4dHymwQT9NQz7IFCjDP9jmexvZ6SgfUsqxoOwFKCbAOSn87MNK+iv6QXDYzLDskz0tTNK0J2LPWMFwp0g3ALAqYcNJhD0EGEQPU9M+qm7sbVJLyPUJiMmVtoWl5bbBft/AlgInYRsQuxg7FoZtit8Szwr7aJ0XybEtnXrHtSA1U9z+GorltoF+04AdbDErBgCXCDcFo6IX/hqPfVNN1S79LYpFUwraF9dxbzuju7tAD2CNPvJGUoOgJ+6c0Of+5Z4LtPbmGQxncvRfvv4ClGSGsHYvMMhVwuVmQjCn3y1nldlGYvNNnA0TQ/NAPLVVV4nSuGtAJuntz2jgH8WBHzuq61YyurNoxNTGNq2uLS8p7byz2DsaQDcGT0WKVMA0CPdnZ6/dCyqGpnXbUgML2hfXcU8u2DfysAu0tuWUQvD+TZR3tq1xHOV3qYkwrA+dNMN1S53XqgBDN/T2xYLAICbCH/oWlJxbqGQs5Qa9gT1NigahuyhO+sqq9y5wb9aYjYeRHRLNxtc77u9vFpvW6JhOEF313m+JYBtAug0vW2xiMk3IAkbfLdVztHbkJEYStDdtZ6bGMNrYCjR2xaLhJRCZm92Lam8VW9DhmMIQTOAfLWeegY8Dg1TOy1Ux0bEVviWeJYZJbSnuxGsfprDV+d5HsBP9bbFIkkIt/V0eJ5lC2fo3hmlLcpRWopcEa5vgFiWQ7Zt+bJj8CCrm+js7vStIgbTTrVaHIYBV/c4vAXN36+aP/ZXB/zjS7IrQkLkJDDySwh82t6O/nTYobmgpwEOX4nzXjDUAswFBoQRYePGOF/7tKe/YEK+cJbWNlikBwa6uLNTemf8GGdXOBK5iGQQwGCHM+ApQWNhR/BH24CQljZo7XLYfCXOPwK4E8DwLC6SIrjkmrd7znqnRdP7s0gj77SEcPXbPbPCEVyMo3PtXQDuPKIFm5Y2aCpoT6nrOgCXxDreE5Rx27o+/OLTAYQjVqKRWQnJDPd/OoDb1vWhJxinwg5wyRFNaIamgibGrk/UhgF4ZlcA177Thw5/3IdhYUDa/TKue6sXz+4KcOU+8mgiFTQVNAOm8Lb9vDOMK9/swc7ujF+YnDHs6JZw5Zs9+LyL/50p0UQyaO1D9ylpfGhQxrVv9+J9r+VXG533WkK49q1etA4q/lVVpAmlaN1Dv6P0nIEwQ+26PrzUZMjcFwsAa/YGcdsHfRiUlI97ktGEEjQVtCjgIRvBr/S8CAN+8lE/nt9tVZg1Gs/tCuCnG/qRzBjeRvCLAh5S36qv0VTQm68uDv/67LxQThIFCRmAn28cwNM7FX8fLDTiie1+3PvpQFIL33LshIZz8sJb/rUworphw9BM0E03VLsogjXnehwFq+YWYKpb+RwOA/DgpkFL1Abgie1+/HJzcjtpTHWLWDW3AN+scORDolWsbqJmq/M1E7Q7L9QAYCYA1OTb8IcL8nHNZFdSlW0e2jSINXstn1ovXtkXwv8kKeZLqx34/dx81OQPzafQaT0Y/JV61h2NJoL2Lan47sjkfIdAuPsbOXjgjFw4BGWyZgD++5N+vGvNKqadtw+E8JMNfYrdDIdAeHh2Lu6flQeX7ej3zRhu7a6tvEI9K79GdUF3LKqqBNFjsY5fMt6JJ8/LR7FTmaglGbhjfT82dVhx6nTxaYeEO9f3x91eIxrFTsJT5+XjonGxPQtGbEV77VhPiiYeg6qCZvUQbHb5aQDF8dqdUiLiuQvcw36G+AhGGG7/oBeHlMc+LRTiHZBx+7pehGRlffOEfBv+cIEbJ5ckGDMxlIiIPMVUrq+oqqB97ZW3gOF8nrZVOQKePr8AUxQOFjsCDEve70PAyv3QjGCE4ft/60NnUNkznuoW8fT5BajM4ZbV3J66ClXXjaom6PbasR4idp+Sc4qdhCfn5GF6kTJR7+iW8OOPkgsfWcSHAbj7wwFsVTCdDQAnFol48rw8FCl0JRmjh9Ss+aGaoEWKrADgVnpegVPA/87JwwmFykS9dn/QmnjRgGd3BfBGs7KI0vQiEY/PyUd+cqWBC2wiW5bMidFQRdC+uop5SGHVSa5dwMo5+Yp96gc3DVrJTCqyuzuC//lMWXhuXK4Ny8/JT2U3LwDs8q46z3dSuMBXpCxoVj/NAUYPpHqdQgfh8XPzUcHvfyEkM/zw7/2WP60CgQjDD9b3KRoElmUJeHxOPkpcqY/riOFXaky4pCxoX3vXHUhyT7+RlGcLWH52HrJE/gf0RU8EDynsVSyO5YFNA9jbyz8rnS0SHj03T8kAMBHHdcNfm+pFUrKmbXFpOYHuTtWI4Uxxi/jFrFxFsZxVuwP4qDWsphmjio/bwlitoLIXAbjn9BxMLlB5SSpjP+mrKy9N5RIpCdou2H8EQl4q14jGt6ocWDgt6r7vUTk8kziAoOV6KCYQYfivDcoiRounZ+HCsZqkYxRIoP9I5QJJC7pzsWcsgJtT+fB41E7Pwuxy/jIP+/oi+M02K4lJKcu3+rG/n9/VOLvCjlun83c2SmGMFqcSxkta0CTQj6HhniYCAffPylM0Rf7kDj92d2uanZhR7OyW8DsFmYwlLsK9s/I03TqNAJdNlJPupZMStG9JxXgCuzHZD+WlxEW47wz+ByjJwP2bBjS1KZN4+LNB7jwNAnDPabmKc3CS5OZke+nkemhBuB1pqkF3VrkdV03i35jpo9YwrFofiXnrQAjrD/EPpP9tsgvneBwaWnQUTkGUb0vmRMWC7qwrygfTvncezh0nZ6NKQXjowU8HFCfVjCbCEaYov9mTI2DpSdr5zdEgYFHXwgkFSs9TLGgbXLcAUPxBqZAlEn48M4e7ffOAjFXGLDBvCJ7/Iogv+/jHGvUzc5GtYG5AJfLJHrxJ6UmKBM3qIRzZCD7tnF3hwMXj+cegj2/3WzOIUQhEGB7/B3/vfGm1A2dW6FRUlFit0jK9ihp3tVVcAGC8IqNU5IenZHPPInb4ZazaYyUvjeS5XQF0BPi+6Nki4Qcn8/8yakBNT7uHKx15CGXqFwTN4s48lGUJuOl4/gHiY9v8SdWOyFT8EsNTO/jDdDef4EJplr4lxBkpm+vgtrZ/adkYgKmSEZUKN07N4k5g8oUYXrQW137Fqj0B7qR9T46A66dkaWwRF5f1LRpTxtuYW9DhiP1fYYDtIlw2wmIF0+LP7PQrXhOXiUgy8KyC/PHa6dlw2tI+EIyGQxJtV/I25hY0gS1Izh71uazGyZ077R2Q8VaL1Uu/0RzEwQG+b/b4PBsuUTAA1xwCt/a4BN252DOWAacnb5G62AhYeDz/z+GT263B4TO7+L/US6ZnQdR9951hMJzZtdQzjqcpl9mCjRZA5dW5qXJJtRPVeXy99NYuCVtGcfmDzzokfN7JNytYk2+LW35AJ4gkNo+nId/3kLFLUzJHA2wEXD+FP+Lx4t7R20uv/oL/3q+fkgWFdYDSAxFXQCKhoDvrivIBnJGyQRpwWY0ThQ6+p//a/hD6w6MvhNcflvFGM19uS5GTcGl12vI1lHJW+10lCXPvEwraxpxzYYDoRjScNsKVk/h8ab/E8Nr+0Ze09OcvQ/BzxuKvnuQySmQjGg5xwHFeokYJBc2ILlTHHm24aqKTewDzUtPoczte4ozDiwJhwURDxJ1jwsAuStQmsRQYJfxW6ElploBzKvh+Jrd0SIpWZ5id5v4I9/4ncyrtqqze1hIimpOoTVxBH5kdnKCeSdow/zj+UflfRpHb8dqX/KG6+cfxD7B1ZFKiWcO4gpYiNlPs8npWhQNjsvn8jrWjSNBr9/OF6ipyBMweY8hh0khIstniBijiqoABZ6prjzbYCNwzWzu6JTQpqD9hVvb2RrC7h8/duGS805ihuigk0mSCbo1mqmmMllw4lj/c9N4o2DZOyTK0i8cZNlR3DETs1HjHYwr6SN3eE1W3SCOmFYkYzzlz+Fdv5hel4d3rsSbfpriksb7QSfGOxhR095KKcUiimqiefJuz+MmmDgl9ocxNwesNydjcyedu8D4zA1EUb0V47B5aiP9NMCJzKvkGNpLM8LcMLh32wcEwd8rsuZzPzEgIohRTmzEFLTBt92TWgulFIncsNZNr4X3IeW8lLlJcbN4IEGxTYx2LNyis0cAWTREIOJNzkuXjtszNvtvAeW/f9DiMlULJC2PVsQ7FEXTsk4zM2ZwrlJt6I+jwZ54f3eaX0cw5G3qWXqu5UydmZxtH0GS6HhoAThvD3+t83J55bscGTneDAMwoM0+47igotjbjhe3GamONthQ7iXt51qcZmPTPe08T3bZ01anTABZz9UpUQTd/vyoLQK5m9mjMzDK+n1KlOz2ZgW2c93Qq5zMyKPmxtq+IKuhsicXdONPonFrKN3Lf0RWBlEE18MIRhl2c5YRncD4jo9JhCxdF+3/UuxKG7QTbH5ZhtndezelyhGSGzzrCmKziTFm/ggmbvpCs6l6L230Sd5HKmjwbek02uSTQ4R3TAMAmB4oBHBzZJqoTtfLi4ms/bg3/7t2WkFV5yMJQZIuEOZUOfKPMds2ta32/H3n8GEF7yrJmi5DflGSkt36qhYUCRAGDEoS53jb/+uH/P0rQHg+yEXLuAqDaVrUWFhrSAkdwsteLr8qpHjUopKDrClhitjAPlUc0+xVHCZoJ8XNNLSyMBhPYUTn7I8N21gjQwlyMCBQd7XLI9El6rbGwSA0CbRz+99EuhzOwGkBLWi2ysEieliOa/YqjBO31YhCCsEAUYO0Gb2FoROGwVodHOADgmCm1vgGp+aFvuptzRPpuy4CMsLkmkywynGyRcMFYJxZMct74/Oa+10YejzrnO3981uYrJhzO/TDj1PcQa74I4mGO/fhmlIpoPDthHUAu+kMy5r7aw9X2zX8uQK5DnULMS97v48q0u+uUbHx3gunWEQI4eupbZvJnt0ZpE1XQMkPnUNc9dAEzUpHLZ3tfCMhXSVhKEjLzHALyVPrcHs7Kqp4cm2r3qicRFumM9v+od1Zsd3Voa056KOJ8cV0mS9KJhi/Adw9FLvOLGQBKy8q6ov0/6t1Rw54gGPq0NUl7CjkXzPaETOpTHYEB6OXsod2c9bQNTg/Vb4taeCT215XQrJk5acLN2UOHIwxBsw4UAAQkxl22oMCZET30/lgHYt4dge3TxJQ04uJLiwYABE2cJjuooFRftrnz+odoinUg9ppCopgnmQWngg3Xgyau3xhQ8GU0cIV+fhj2xToUb9W36QXtEAi8789v4o3ueQWt5HkYG5ZEDw3s0MaY9OLgfIMhE/fQYcYnaCW/WEZGIGyPeSzWARZhW7Qxx8IiNUKiI6Y2Ywq6eIW3GUDU4LWFhW4QOkof+fKYxbFDJCp4vlVteyzUh9eR4PRMjA1DXM8hvqAZM31+NG942czeJe92EnIGKJoBcTWZoIdmf1PTmHQjMyDEGb0w84DJwanooIkjOUMQEFeTcQUtRmRTCzoQYdxryrJMLOhsTtsjDNyFaAwKE0n+e7wGcQWd99vWNgB7VDUpjQwqKF2XrWBW0WhkKZj985t4v3MCduY1HGqP1ybx1sjAu+qZlF4GORMcCIDLxD20y8afnzFg6vqU7L1ELRI+CSL2uiq26IAvwNcb5ToEUw8KRYHfZeoKmjdVloHWJmqTUNAygm8BMGVl8E7Ol2feOslfw3sPPvMKOiRlhxJ6CwkFXdzQ1QvQ+kTtjEgnZw9dlAGC5k3c530mhoOwrvTBjoQ5+rzO18spmqMLXQG+BI3CDFjFUciZ52zifWVe4WnE9RRkwmoApnsSLQOcLkcGCLqUc3VOi5LkaeMgR8LCGp6GXG+yuKHlAIC48T8j0swp6Moc8wvaw3kPvF9yY0HrSn57gKsAEv+bJLyQtD064eXc3qyKc3W4kanM4QukH+g3n6AZGLf2uN+kXZBWwUTRjpDMcIjTX+QVg5GpyuW7h5YB2Wz7yoTsJK9O3Oww3ILOXdbWChCXY24E9vVFuBeO8orByPDegyQzNPWap5dmwEuJZgeHo+i3VoD8mHKT9GGXjzPC4SAUZsDS/hIXca/o3tNrnulCgfC4ovZKGueXHHwz3gJFI7Gnl0/QkwozYxk0AEzK53udu7rN0kPT3oJi7ztKzlAkaKqHDIEalRmlD//w8fVCkzi3gDMDEzm3p/tHl0mGQkxuoHpl4WLFw3spK7gSAF81Qp2QGbClk6+HPq4gcwQ9mfNetnRFzLBVQ68sBJ9QepJiQZc+2NEHpsyvSTd7eyPo46xXN70oc1yOEzjvpTckYx+nS6YXBKw4nHahjKQCsDLDMgBRa4sZgc2dfO6G00aY4s6cHnpqgY179cpnnM9IJ4Jh2BqSOTEpQRev8DYTmOKfg3TxYSufj3hikQ0i74I8E2C3EaYV8X1BN7Qatj8CGB4tbWz2JnNq0lNkYYj3APAne75WMPC/rJNL7NoaowO897T+UNiQfjQDApGI8GCy5yct6NLGZi8YDBeX3tUtoYMzRXJmaeb4z0PM4LynjgDDnm5D+tGNvHkb0UgpicEuSvcBUOy4a8k6L5+7IQqEGaWZ10OfVmaHyPlW3z9oOLejWwzhgVQukJKgc5e1tRJwbyrXUJs3D3C6G8U25Ngzx38eItdO3JGbt1oMJmjGfpa/0pvS7hEpp5kVlBQ+AmBXqtdRg9ZBGdu6+Ebvs8szr3ceYna5g6vd5x0SDg0aY9aQgB3usGd5qtdJWdBUvy0EhrtSvY4a/OVAiHugc3YF30s3I+dU8PXQDMDbBumlZSbcQSs3pjyFqUoicOFy78sAXlLjWqnwSlOQq11ljsA9CWFGphfbUcGZ8P9/nM9MY1YXLT9wzJ6DyaBaZrsk2pcA8Kl1PaXs7o5w52/MHes0ddmCRBCAb1Vyuh1dEnb16DrJ0hORhO+rdTHVBF36yJcHidjdal1PKX/cG+Bue0FV5robQ8wdy7+55stN+rkdBNyRSphuJKquPSpoOLgSwJtqXpOHQIThlS/53Y0TizPX3Rjin0pEbrfjT00BBHQo5MiANwoavarOOKsqaAKYBNsNIKR1486X9gbRHeR7IZfVuLjLz5oZgYBLq11cbbuDDC+n35duj4j2GwnqTliqvjr0yAzizWpfNxYMwO9387kbBODS6sx3N4aYN4F/rPC7nYF07+n+vXiV+JNFk+XOhY3ePzHGHtXi2iN5qzmEJs5UyFPH2DE2A9YP8lKVI3BPhe/ri+Cv3rT50o2FjV5N1qdqtn6/MOypQ4Li1KnCAPxmG39+1NWT+H6CM4mrJ/Pf87Itfs17aQI+dJcU3qHV9TUTNK3cGJZlXA2gTavPeH1/EDu7+UJOlTkCzucMZWUSc6ucqOIcHO7ukbSeDm+VJGF+rH261UDTCivFK7zNEOgqaFDPIxxhWL6Vv3e+ZkpWhmw6qQwbAVcp+GVq2DKoVd2OMBhboGaILhqalwwq/HXLuyAsUvu6z+4OcPvOeQ4B82r447KZxvwJTuRyJmLt7Y1wD7IVwEC0sHD5wffVvvBI0lIDq7DB+wSB7lfreh0Bht9u43/oN0zhf6GZSJ5DwLWTs7jbL9/qV7dKKeGewoaWp9S7YGzSVtStoLHlRwT8QY1r3bdxAP1hvgfudhKuUfAyM5UbpjqR7+B73QNhhl9sGlTng4mecTd469W5WGLSJmgCWEGo4noAr6ZynbX7g3ijmX8S4MapWaO6dx4i1y7gxqn8btfa/UG8ruA5x+AVd7D8JrUnT+KR1rKbtHJj2F1SeDkRktq3pSPAcO8nA9ztx2QL+LdRGKqLxTWTs1CWxf/Kf/7xAPdytmMgvN3d77hSjZRQJaS9jizVbwsFnJH5IHyg9Nxfbh6AL8T/gH94Srap9x9Um2yRcOcp2dztfSGGX27m70C+gvBB0Bm5rOapfaqPLhOhS2Hk8odbB/xBfBsKEpn6wwxr9/OHL08tE3HhuNEb2YjFxeOd3LOHALB2fwj9ivY2ZO9JWaGLyx9uTeKbkDq6Vfr2rPQOuin7OwD+xNO+qVdCmDMjTBQIP5qRk9E5z8lCAH48M4e7Hkk4wtDEX6301e5+50U8m/toha6l66lhT9AdqlhAwHOJ2toVzIosmubCpILMTxFNlskFIhaewB/54Xr2RM+4QxXz9HAzhqP7Xgy0cmO4oNF7DYCfxWs3Md/GFXaaViTi5uOtMF0ibjnBhRM4SgnnOwRMTFShleHX7oaW69M9AIyG7oIGDof0Chu99QD+HTGmyUWBEoadHALh3tNyM6q8l1aIAuG+03MT1sK7caoz3vOUiNiiwuXepekMzcXDEIIeorDR+yQE+jZiJDTddHw2Loox0HMIhAdm52JSBhVf1JpJbhsemB1b1BeNc+Km42NGRVrB2PnuhoNpSRPmxZBdWceiqkpRlF9kwKyRxxiAtV8G8eLeIL7okZBlI8wss+Pfj8/CBAMUL+8LyZj1R761wh/OK0Qe5+ydluztjeCJ7X580haGP8JwXIGI+ROcuGh8zAUCnzAbLi9a5t2fXksTY0hBAwCrm+jsweCvGMOtetuiBDMKWgEMwHJ3SeEdWqaApoJhQwHUsCcIYHHn4opXbAI9yYByvW0a5bQD+N7hlSZJVbpNC4bvHopXHHw9DNsM6LCa3OIwDHgjLIdP0mrZlJoYXtDA4YW37kbvt0F0PYBOve0ZRXQD7PbCEu/FZSvaD+ltDA+mEDRwJLTX0PK7sByeDqJn9LZnFPCqTHRiYePBZUp3otITw/rQsTjSU1zXVedZTQy/BDBJb5syCcawExB+oFatuXRjmh56JEUN3v9zhyqmAex2GHybOZPQTQz/UShkn2xWMQMm7KGHc2SqdVlfXflzEqO7AVoEwJr3VsYgGH5jC+MXqRYbNwKGjUMnQ9+iMWVhu+0HYFhKgC6Z/SaKQ4cY6KkIhJ8lu+OUEckoQQ/RsaiqUhDl2wi4BUBBOj/bBILuZoRHI8z260wS8hAZKegh2u8qyRMHnDeDWC2AmnR8pnEFTXsBNErZwcf1zFfWmowW9BCsHkJPp+c8BroOjM2Hhn62wQQdAvAyIzxTeMj7Gq2GIfdxU5NRIejh9NWVl0pMuAqEBWCYDZUjPQYQtAzgA8bwghjGqkwY6Clh1Al6OB2LqipttsgVAF0KwpkAUi5+p5OgQyCsA/CKxGwvZqJvzMuoFvRw2u8qyRMHHeczxi4E6FwiTEnmOv1hhtPXdHG1/ejyoqRrhhCwA2DvMUavh1n47bIV7f1JXSjDsAQdg7668lJJFmYzwlnEMAOEkwEU8Zx72pouDCRYKZ1jJ2y4nOtywOH8lc2MYSMRPrCFsH60uRK8WIJWQMeiqkoSIicKgnA8GKsGUAOiGoCNA5A/1O6uv/fjzwn2fLlkvBMPnpE7/F+9AO0HY00AmgDWJBC2hyB+PppdCKWYeqYw3RwpBdsCHFv5idVPc3R09xfb5EDx6WNsJ73RjMckGVHXL4kCBk8fY7uZCZEtEcHVWeLO7TRqwrzZsHpojfCUZc2GLL8AoHLEoRYIwgJvm3+9HnZlOpagNcTjQTYFXVcwsBkAQKCNzBlY7fVCpdKeFhYWFhYWFhYWOvD/3Ukird+R1uwAAAAASUVORK5CYII=">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+  :root{
+    --bg:#0F131A; --surface:#1A1F29; --surface2:#232A36; --ink:#EEF1F6; --soft:#98A2B2;
+    --orange:#FF7A2D; --orange-text:#FFB078; --orange-tint:rgba(255,122,45,.15);
+    --green:#3FCF86; --green-text:#76E0AB; --green-tint:rgba(63,207,134,.14);
+    --line:#2C3340; --shadow:0 1px 2px rgba(0,0,0,.45), 0 10px 30px rgba(0,0,0,.35);
+    --disp:'Fredoka',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;}
+  body{background:radial-gradient(1000px 480px at 50% -8%, rgba(255,122,45,.10), transparent 60%), var(--bg);
+    color:var(--ink);font-family:var(--body);font-size:15px;-webkit-font-smoothing:antialiased;min-height:100vh;}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 18px 90px;}
+
+  .head{display:flex;align-items:center;gap:14px;padding:20px 0 4px;}
+  .ball{width:52px;height:52px;border-radius:50%;flex:0 0 auto;cursor:pointer;box-shadow:var(--shadow);}
+  .title h1{font-family:var(--disp);font-weight:700;font-size:25px;letter-spacing:.3px;margin:0;line-height:1;}
+  .title h1 .o{color:var(--orange-text);}
+  .title .dates{font-weight:600;color:var(--soft);font-size:13px;margin-top:6px;}
+  .tagline{margin:14px 0 2px;font-family:var(--disp);font-weight:600;font-size:15px;color:var(--soft);}
+  .tagline b{color:var(--orange-text);}
+
+  .tabs{display:flex;gap:8px;margin-top:16px;}
+  .tab{font-family:var(--disp);font-weight:600;font-size:15px;color:var(--soft);background:var(--surface);border:1px solid var(--line);
+    padding:10px 20px;border-radius:999px;cursor:pointer;box-shadow:var(--shadow);transition:.15s;}
+  .tab:hover{color:var(--ink);}
+  .tab.active{background:var(--orange);color:#16100A;border-color:var(--orange);}
+
+  .controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0 4px;}
+  .lbl{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--soft);}
+  .seg{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:var(--shadow);}
+  .seg button{font-family:var(--disp);font-weight:600;font-size:14px;color:var(--soft);background:none;border:none;padding:8px 18px;border-radius:999px;cursor:pointer;}
+  .seg button.active{background:var(--orange);color:#16100A;}
+  select,input[type=text]{font-family:var(--body);font-weight:600;font-size:14px;color:var(--ink);background:var(--surface2);
+    border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:var(--shadow);}
+  select:focus,input:focus{outline:none;border-color:var(--orange);}
+  .spacer{margin-left:auto;}
+
+  .ticket{margin:18px 0 6px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:var(--surface);border:1px solid var(--line);}
+  .ticket .t-top{background:var(--orange);color:#16100A;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;
+    font-family:var(--disp);font-weight:600;font-size:13px;letter-spacing:.3px;}
+  .ticket .t-body{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding:18px;}
+  .ticket .mu{font-family:var(--disp);font-weight:700;font-size:27px;line-height:1.1;}
+  .ticket .mu .v{color:var(--soft);font-weight:600;font-size:18px;}
+  .ticket .meta{text-align:right;}
+  .ticket .meta .d{font-family:var(--disp);font-weight:600;font-size:16px;}
+  .ticket .meta .t{color:var(--soft);font-size:13px;margin-top:4px;font-weight:500;}
+  .ticket.done .t-top{background:var(--surface2);color:var(--soft);}
+  .ticket.done .mu{color:var(--soft);font-size:20px;}
+  .ticket.champ .mu{color:var(--orange-text);}
+
+  .section{font-family:var(--disp);font-weight:700;font-size:16px;margin:30px 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;}
+  .section .cap{font-family:var(--body);font-weight:500;font-size:13px;color:var(--soft);}
+
+  .legend{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:0 2px 6px;font-family:var(--body);font-weight:600;font-size:12px;color:var(--soft);}
+  .legend .chip{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;vertical-align:middle;}
+
+  .scroller{overflow-x:auto;padding:4px 2px 10px;}
+  .scrollhint{font-family:var(--body);font-weight:600;font-size:12px;color:var(--soft);margin:2px 2px 8px;display:none;}
+  .bracket{position:relative;display:flex;gap:46px;min-width:min-content;padding:4px 2px;}
+  .wires{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:visible;}
+  .round{display:flex;flex-direction:column;min-width:212px;position:relative;z-index:1;}
+  .round-head{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--soft);text-align:center;margin-bottom:12px;height:16px;}
+  .col{display:flex;flex-direction:column;flex:1;}
+  .match{flex:1;display:flex;flex-direction:column;justify-content:center;}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);}
+  .slot{display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:600;}
+  .slot + .slot{border-top:1px solid var(--line);}
+  .slot .nm{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .slot .sc{font-family:var(--disp);font-weight:700;font-size:18px;color:var(--soft);min-width:24px;text-align:right;}
+  .slot.win{background:var(--green-tint);}
+  .slot.win .nm{color:var(--ink);} .slot.win .sc{color:var(--green-text);}
+  .slot.win::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);flex:0 0 auto;}
+  .slot.lose{color:var(--soft);}
+  .slot.lose .sc{color:#6B7480;}
+  .slot.lose::before{content:"";width:7px;height:7px;border-radius:50%;background:transparent;flex:0 0 auto;}
+  .slot.tbd{color:#5C6675;font-style:italic;}
+  .slot.tbd::before{content:"";width:7px;flex:0 0 auto;}
+  .card.tracked{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange-tint), var(--shadow);}
+  .slot.tracked{background:var(--orange-tint);}
+  .slot.tracked .nm{color:var(--orange-text);}
+  .slot.tracked.win::before{background:var(--orange);}
+  .slot.tracked .sc{color:var(--orange-text);}
+  .utag{font-family:var(--body);font-weight:600;font-size:11px;color:var(--soft);padding:7px 14px;border-top:1px dashed var(--line);background:rgba(255,255,255,.02);}
+
+  .day{margin-bottom:24px;}
+  .day h3{font-family:var(--disp);font-weight:700;font-size:18px;margin:0 0 12px;}
+  .game{display:grid;grid-template-columns:92px 1fr auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);
+    border-radius:14px;padding:14px 16px;margin-bottom:9px;box-shadow:var(--shadow);}
+  .game.tracked{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange-tint), var(--shadow);}
+  .game .time{font-family:var(--disp);font-weight:700;font-size:15px;color:var(--orange-text);}
+  .game .teams{font-weight:600;font-size:15px;}
+  .game .teams small{display:block;color:var(--soft);font-weight:500;font-size:12px;margin-top:3px;}
+  .game .where{text-align:right;font-family:var(--disp);font-weight:600;font-size:14px;color:var(--soft);}
+  .empty{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--soft);font-weight:600;}
+
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:4px;}
+  .info-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow);}
+  .info-card h4{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--orange-text);margin:0 0 8px;letter-spacing:.3px;}
+  .info-card p{margin:0;color:var(--soft);font-size:14px;line-height:1.6;font-weight:500;}
+  .info-card .big{font-family:var(--disp);font-weight:700;font-size:24px;color:var(--ink);}
+
+  .foot{margin-top:30px;text-align:center;color:var(--soft);font-weight:500;font-size:12px;}
+  @media (max-width:560px){
+    .title h1{font-size:20px;} .ticket .mu{font-size:22px;} .spacer{margin-left:0;width:100%;}
+    .scrollhint{display:block;}
+  }
+</style>
+
+<div class="wrap">
+  <div class="head">
+    <svg class="ball" id="logo" viewBox="0 0 52 52" title="Main site">
+      <circle cx="26" cy="26" r="25" fill="#EF6C1A"/>
+      <g stroke="#1A1407" stroke-width="2.2" fill="none" stroke-linecap="round">
+        <path d="M26 1v50M1 26h50M7 9c10 7 12 27 5 36M45 9c-10 7-12 27-5 36"/>
+      </g>
+    </svg>
+    <div class="title">
+      <h1>Little Dribblers <span class="o">Nationals</span></h1>
+      <div class="dates">July 17–19, 2026 · Orangefield, TX</div>
+    </div>
+  </div>
+  <div class="tagline">Pick your team. <b>See your next game in one tap.</b></div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-view="brackets">Brackets</button>
+    <button class="tab" data-view="schedule">Schedule</button>
+    <button class="tab" data-view="info">Info</button>
+  </div>
+
+  <div id="view"></div>
+
+  <div class="foot">Preview · sample teams shown until seeding is set</div>
+</div>
+
+<script>
+(function(){
+  var TOURNEY={conferences:[
+    {id:"american",name:"American",divisions:[
+      {id:"am-br",name:"Boys Rookie",size:16,demo:true},{id:"am-bj",name:"Boys Junior",size:16},
+      {id:"am-bs",name:"Boys Senior",size:8},{id:"am-bm",name:"Boys Major",size:8},
+      {id:"am-gr",name:"Girls Rookie",size:16},{id:"am-gs",name:"Girls Senior",size:8}]},
+    {id:"continental",name:"Continental",divisions:[
+      {id:"co-br",name:"Boys Rookie",size:16},{id:"co-bj",name:"Boys Junior",size:8},
+      {id:"co-bs",name:"Boys Senior",size:8},{id:"co-bm",name:"Boys Major",size:8},
+      {id:"co-gr",name:"Girls Rookie",size:8},{id:"co-gs",name:"Girls Senior",size:8}]}
+  ]};
+  var DAYS=["Friday, July 17","Saturday, July 18","Sunday, July 19"];
+  var COURTS=["OF Competition Gym","OF Old Gym","OF Junior High","BC Competition Gym","BC Elementary Gym","BC Junior High Gym","BC Old Gym","LCM Grove","LCM Cave","LC Junior High","Mauriceville Junior High","Salvation Army Gym","ORC Gym 1","ORC Gym 2","Vidor Competition Gym","Vidor Middle School","Vidor Junior High","Vidor Elementary"];
+  var SLOTS=["9:00 AM","10:30 AM","12:00 PM","1:30 PM","3:00 PM","4:30 PM","6:00 PM"];
+  var DEMO=["Orangefield","Bridge City","Vidor","Lumberton","Silsbee","Buna","Kountze","Hardin-Jefferson",
+            "Nederland","Port Neches","Sour Lake","Warren","Jasper","Newton","Kirbyville","Woodville"];
+
+  function roundNames(n){var base=["Final","Semifinals","Quarterfinals"],names=[];for(var r=0;r<n;r++){var ft=n-1-r;names[r]=ft<base.length?base[ft]:("Round "+(r+1));}return names;}
+  function makeBracket(teams){var rounds=[],cur=[];for(var i=0;i<teams.length;i+=2)cur.push({a:{team:teams[i],score:null},b:{team:teams[i+1],score:null},winner:null});rounds.push(cur);var n=cur.length;while(n>1){var nx=[];for(var j=0;j<n/2;j++)nx.push({a:{team:null,score:null},b:{team:null,score:null},winner:null});rounds.push(nx);n=nx.length;}return rounds;}
+  function propagate(rounds){for(var r=0;r<rounds.length-1;r++){rounds[r].forEach(function(m,i){var w=m.winner?m[m.winner]:null;var p=rounds[r+1][Math.floor(i/2)];p[(i%2===0)?"a":"b"]=w?{team:w.team,score:null}:{team:null,score:null};});}}
+  function seeds(size){var a=[];for(var i=1;i<=size;i++)a.push("Seed "+(i<10?"0":"")+i);return a;}
+
+  var cache={};
+  function getDivision(confId,div){
+    var key=confId+"/"+div.id;if(cache[key])return cache[key];
+    var winners,consolation,demo=false;
+    if(div.demo){demo=true;var teams=DEMO.slice(0,div.size);winners=makeBracket(teams);
+      winners[0].forEach(function(m,i){m.a.score=30+((i*7)%18);m.b.score=28+((i*5)%16);m.winner=(m.a.score>=m.b.score)?"a":"b";});propagate(winners);
+      winners[1].forEach(function(m,i){if(i%2===0&&m.a.team&&m.b.team){m.a.score=40+((i*3)%12);m.b.score=37+((i*4)%11);m.winner=(m.a.score>=m.b.score)?"a":"b";}});propagate(winners);
+      winners[1].forEach(function(m){if(!m.winner&&m.a.team&&m.b.team)m._sched={date:"Sat, Jul 18",time:"3:00 PM",where:"OF Competition Gym"};});
+    }else{winners=makeBracket(seeds(div.size));winners[0].forEach(function(m,i){m._sched={date:DAYS[i%DAYS.length].split(",")[0],time:SLOTS[i%SLOTS.length],where:COURTS[i%COURTS.length]};});}
+    var cs=Math.max(2,div.size/2),ct=[];for(var i=0;i<cs;i++)ct.push("TBD");consolation=makeBracket(ct);
+    consolation.forEach(function(rd){rd.forEach(function(m){m.a.team=null;m.b.team=null;});});
+    cache[key]={winners:winners,consolation:consolation,demo:demo,div:div};return cache[key];
+  }
+
+  var state={view:"brackets",confId:"american",divId:"am-br",follow:null,schedConf:"all",schedDiv:"all",schedTeam:""};
+  var viewEl=document.getElementById("view");
+  function confById(id){return TOURNEY.conferences.filter(function(c){return c.id===id;})[0];}
+  function divById(conf,id){return conf.divisions.filter(function(d){return d.id===id;})[0];}
+  function won(m){return m.winner?m[m.winner].team:null;}
+  function lost(m){return m.winner?(m.winner==="a"?m.b.team:m.a.team):null;}
+  function isUpcoming(m){return m.winner===null&&m.a.team&&m.b.team;}
+  function namedTeams(rounds){var s={};rounds[0].forEach(function(m){[m.a,m.b].forEach(function(x){if(x.team&&x.team.indexOf("Seed")!==0&&x.team!=="TBD")s[x.team]=1;});});return Object.keys(s).sort();}
+
+  function renderBrackets(){
+    var conf=confById(state.confId),div=divById(conf,state.divId)||conf.divisions[0];state.divId=div.id;
+    var data=getDivision(conf.id,div),named=namedTeams(data.winners);
+    if(state.follow&&named.indexOf(state.follow)<0)state.follow=null;
+    var h='<div class="controls"><span class="lbl">Conference</span><div class="seg" id="conf-seg">';
+    TOURNEY.conferences.forEach(function(c){h+='<button data-conf="'+c.id+'" class="'+(c.id===conf.id?"active":"")+'">'+c.name+'</button>';});
+    h+='</div><span class="lbl">Division</span><select id="div-sel">';
+    conf.divisions.forEach(function(d){h+='<option value="'+d.id+'"'+(d.id===div.id?" selected":"")+'>'+d.name+'</option>';});
+    h+='</select>';
+    if(named.length){h+='<div class="spacer"></div><span class="lbl">Follow your team</span><select id="follow-sel"><option value="">— none —</option>';
+      named.forEach(function(t){h+='<option'+(t===state.follow?" selected":"")+'>'+t+'</option>';});h+='</select>';}
+    h+='</div><div id="banner-slot"></div>';
+    h+='<div class="legend"><span><span class="chip" style="background:var(--orange)"></span>Your team</span>'+
+       '<span><span class="chip" style="background:var(--green)"></span>Won &amp; advanced</span>'+
+       '<span><span class="chip" style="background:#fff;border:1px solid var(--line)"></span>Open slot</span></div>';
+    h+='<div class="section">Championship Bracket <span class="cap">'+conf.name+' · '+div.name+'</span></div>';
+    h+='<div class="scrollhint">← swipe to see all rounds →</div><div class="scroller"><div class="bracket" data-which="w"><svg class="wires"></svg></div></div>';
+    h+='<div class="section">Consolation Bracket <span class="cap">first-round losers play on here</span></div>';
+    h+='<div class="scroller"><div class="bracket" data-which="c"><svg class="wires"></svg></div></div>';
+    viewEl.innerHTML=h;
+    document.getElementById("conf-seg").onclick=function(e){var c=e.target.getAttribute("data-conf");if(!c)return;state.confId=c;state.divId=confById(c).divisions[0].id;state.follow=null;renderBrackets();};
+    document.getElementById("div-sel").onchange=function(e){state.divId=e.target.value;state.follow=null;renderBrackets();};
+    var fs=document.getElementById("follow-sel");if(fs)fs.onchange=function(e){state.follow=e.target.value||null;renderBrackets();};
+    paintBracket(viewEl.querySelector('.bracket[data-which="w"]'),data.winners);
+    paintBracket(viewEl.querySelector('.bracket[data-which="c"]'),data.consolation);
+    renderBanner(data);
+  }
+
+  function slotHTML(s,m,side){
+    if(!s.team)return '<div class="slot tbd"><span class="nm">TBD</span></div>';
+    var cls="slot";if(m.winner)cls+=(m.winner===side)?" win":" lose";
+    if(state.follow&&s.team===state.follow)cls+=" tracked";
+    var sc=(s.score==null)?"":'<span class="sc">'+s.score+'</span>';
+    return '<div class="'+cls+'"><span class="nm">'+s.team+'</span>'+sc+'</div>';
+  }
+  function paintBracket(bracket,rounds){
+    Array.prototype.slice.call(bracket.querySelectorAll('.round')).forEach(function(n){n.remove();});
+    var names=roundNames(rounds.length);
+    rounds.forEach(function(round,r){
+      var col=document.createElement('div');col.className='round';
+      var head=document.createElement('div');head.className='round-head';head.textContent=names[r];col.appendChild(head);
+      var inner=document.createElement('div');inner.className='col';
+      round.forEach(function(m,i){
+        var match=document.createElement('div');match.className='match';match.dataset.r=r;match.dataset.i=i;
+        var tracked=state.follow&&(m.a.team===state.follow||m.b.team===state.follow);
+        var card=document.createElement('div');card.className='card'+(tracked?' tracked':'');
+        var tag=isUpcoming(m)&&m._sched?('<div class="utag">'+m._sched.date+' · '+m._sched.time+' · '+m._sched.where+'</div>'):'';
+        card.innerHTML=slotHTML(m.a,m,'a')+slotHTML(m.b,m,'b')+tag;
+        match.appendChild(card);inner.appendChild(match);
+      });
+      col.appendChild(inner);bracket.appendChild(col);
+    });
+    requestAnimationFrame(function(){drawWires(bracket);});
+  }
+  function drawWires(bracket){
+    var svg=bracket.querySelector('.wires'),brect=bracket.getBoundingClientRect();
+    svg.setAttribute("width",bracket.scrollWidth);svg.setAttribute("height",bracket.scrollHeight);svg.innerHTML="";
+    var byKey={};Array.prototype.slice.call(bracket.querySelectorAll('.match')).forEach(function(m){byKey[m.dataset.r+'-'+m.dataset.i]=m;});
+    Array.prototype.slice.call(bracket.querySelectorAll('.match')).forEach(function(m){
+      var r=+m.dataset.r,i=+m.dataset.i;if(r===0)return;
+      var parentHas=state.follow&&(m.querySelector('.slot.tracked')!==null);
+      [2*i,2*i+1].forEach(function(ci){
+        var child=byKey[(r-1)+'-'+ci];if(!child)return;
+        var childHas=state.follow&&(child.querySelector('.slot.tracked')!==null);
+        var cr=child.getBoundingClientRect(),pr=m.getBoundingClientRect();
+        var x1=cr.right-brect.left,y1=cr.top-brect.top+cr.height/2;
+        var x2=pr.left-brect.left,y2=pr.top-brect.top+pr.height/2,midx=(x1+x2)/2;
+        var p=document.createElementNS("http://www.w3.org/2000/svg","path");
+        p.setAttribute("d","M"+x1+" "+y1+" H"+midx+" V"+y2+" H"+x2);p.setAttribute("fill","none");
+        var on=parentHas&&childHas;
+        p.setAttribute("stroke",on?"#FF7A2D":"#2E3644");p.setAttribute("stroke-width",on?"2.5":"1.5");
+        svg.appendChild(p);
+      });
+    });
+  }
+
+  function renderBanner(data){
+    var slot=document.getElementById("banner-slot");if(!slot)return;
+    if(!state.follow){slot.innerHTML="";return;}
+    var name=state.follow,rounds=data.winners,next=null,elim=null,champ=false;
+    for(var r=0;r<rounds.length;r++)for(var i=0;i<rounds[r].length;i++){var m=rounds[r][i];if(!((m.a.team===name)||(m.b.team===name)))continue;
+      if(isUpcoming(m)&&!next)next={m:m,r:r};if(m.winner){if(won(m)===name&&r===rounds.length-1)champ=true;if(lost(m)===name)elim={m:m,r:r};}}
+    var names=roundNames(rounds.length);
+    if(champ){slot.innerHTML='<div class="ticket champ"><div class="t-top"><span>'+name+'</span></div><div class="t-body"><div class="mu">Champions 🏆</div></div></div>';return;}
+    if(next){var m=next.m,opp=(m.a.team===name)?m.b.team:m.a.team,sc=m._sched||{date:"TBD",time:"",where:""};
+      slot.innerHTML='<div class="ticket"><div class="t-top"><span>'+name+' · Next Game</span><span>'+names[next.r]+'</span></div>'+
+        '<div class="t-body"><div class="mu">'+name+' <span class="v">vs</span> '+(opp||"TBD")+'</div>'+
+        '<div class="meta"><div class="d">'+sc.date+'</div><div class="t">'+[sc.time,sc.where].filter(Boolean).join(" · ")+'</div></div></div></div>';return;}
+    if(elim){slot.innerHTML='<div class="ticket done"><div class="t-top"><span>'+name+'</span><span>'+names[elim.r]+'</span></div><div class="t-body"><div class="mu">Now in the Consolation bracket</div></div></div>';return;}
+    slot.innerHTML='<div class="ticket done"><div class="t-top"><span>'+name+'</span></div><div class="t-body"><div class="mu">No game scheduled yet</div></div></div>';
+  }
+
+  function buildSchedule(){var games=[];TOURNEY.conferences.forEach(function(c){c.divisions.forEach(function(d){var data=getDivision(c.id,d);
+    data.winners[0].forEach(function(m,i){var sc=m._sched||{date:DAYS[i%DAYS.length].split(",")[0],time:SLOTS[i%SLOTS.length],where:COURTS[i%COURTS.length]};
+      var dayFull=DAYS.filter(function(D){return D.indexOf(sc.date)===0;})[0]||DAYS[i%DAYS.length];
+      games.push({day:dayFull,time:sc.time,court:sc.where,conf:c.id,confName:c.name,divName:d.name,a:m.a.team||"TBD",b:m.b.team||"TBD"});});});});return games;}
+  function renderSchedule(){
+    var h='<div class="controls"><span class="lbl">Conference</span><div class="seg" id="s-conf">';
+    h+='<button data-c="all" class="'+(state.schedConf==="all"?"active":"")+'">All</button>';
+    TOURNEY.conferences.forEach(function(c){h+='<button data-c="'+c.id+'" class="'+(state.schedConf===c.id?"active":"")+'">'+c.name+'</button>';});
+    h+='</div><span class="lbl">Division</span><select id="s-div"><option value="all">All divisions</option>';
+    var seen={};TOURNEY.conferences.forEach(function(c){c.divisions.forEach(function(d){if(!seen[d.name]){seen[d.name]=1;h+='<option value="'+d.name+'"'+(state.schedDiv===d.name?" selected":"")+'>'+d.name+'</option>';}});});
+    h+='</select><div class="spacer"></div><input type="text" id="s-team" placeholder="Find a team…" value="'+state.schedTeam.replace(/"/g,"&quot;")+'"></div><div id="sched-list"></div>';
+    viewEl.innerHTML=h;
+    document.getElementById("s-conf").onclick=function(e){var c=e.target.getAttribute("data-c");if(!c)return;state.schedConf=c;renderSchedule();};
+    document.getElementById("s-div").onchange=function(e){state.schedDiv=e.target.value;paintSchedule();};
+    document.getElementById("s-team").oninput=function(e){state.schedTeam=e.target.value;paintSchedule();};
+    paintSchedule();
+  }
+  function paintSchedule(){
+    var games=buildSchedule(),q=state.schedTeam.trim().toLowerCase();
+    var filtered=games.filter(function(g){if(state.schedConf!=="all"&&g.conf!==state.schedConf)return false;if(state.schedDiv!=="all"&&g.divName!==state.schedDiv)return false;
+      if(q&&g.a.toLowerCase().indexOf(q)<0&&g.b.toLowerCase().indexOf(q)<0)return false;return true;});
+    var list=document.getElementById("sched-list");
+    if(!filtered.length){list.innerHTML='<div class="empty">No games match that filter.</div>';return;}
+    var h='';
+    DAYS.forEach(function(day){
+      var dg=filtered.filter(function(g){return g.day===day;}).sort(function(a,b){return SLOTS.indexOf(a.time)-SLOTS.indexOf(b.time)||a.court.localeCompare(b.court);});
+      if(!dg.length)return;h+='<div class="day"><h3>'+day+'</h3>';
+      dg.forEach(function(g){var tr=q&&(g.a.toLowerCase().indexOf(q)>=0||g.b.toLowerCase().indexOf(q)>=0);
+        h+='<div class="game'+(tr?' tracked':'')+'"><div class="time">'+g.time+'</div><div class="teams">'+g.a+' vs '+g.b+'<small>'+g.confName+' · '+g.divName+'</small></div><div class="where">'+g.court+'</div></div>';});
+      h+='</div>';
+    });
+    list.innerHTML=h;
+  }
+
+  function renderInfo(){
+    var total=0;TOURNEY.conferences.forEach(function(c){total+=c.divisions.length;});
+    viewEl.innerHTML='<div class="info-grid">'+
+      '<div class="info-card"><h4>When</h4><p class="big">Jul 17–19, 2026</p><p>Three days of bracket play.</p></div>'+
+      '<div class="info-card"><h4>Divisions</h4><p class="big">'+total+'</p><p>Across the American and Continental conferences.</p></div>'+
+      '<div class="info-card"><h4>Format</h4><p>Double elimination. Every division has a championship bracket and a consolation bracket.</p></div>'+
+      '<div class="info-card"><h4>Venues</h4><p>Played across host gyms in Orangefield, Bridge City, Vidor, LCM, the Orange Rec Center, and the Salvation Army. Every game shows its gym.</p></div>'+
+      '<div class="info-card"><h4>Host</h4><p>Hosted by Orangefield Little Dribblers. Tap the basketball up top for the main tournament site.</p></div>'+
+      '<div class="info-card"><h4>Live Scores</h4><p>Brackets and the schedule update as finals come in. Follow your team to jump straight to its next game.</p></div>'+
+    '</div>';
+  }
+
+  function render(){Array.prototype.slice.call(document.querySelectorAll(".tab")).forEach(function(t){t.classList.toggle("active",t.getAttribute("data-view")===state.view);});
+    if(state.view==="brackets")renderBrackets();else if(state.view==="schedule")renderSchedule();else renderInfo();}
+  document.getElementById("tabs").onclick=function(e){var v=e.target.getAttribute("data-view");if(!v)return;state.view=v;render();};
+  document.getElementById("logo").onclick=function(){alert("Tap-through to the main tournament site (tickets, merch, info).");};
+  window.addEventListener("resize",function(){if(state.view==="brackets")Array.prototype.slice.call(document.querySelectorAll('.bracket')).forEach(function(b){requestAnimationFrame(function(){drawWires(b);});});});
+  render();
+})();
+</script>
